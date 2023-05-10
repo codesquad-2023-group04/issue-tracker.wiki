@@ -24,4 +24,4 @@
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/iOS-Folder-Structure">iOS Folder Structure</a></li>
   </ul>
 
-<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/Branch-Rule"></a>Branch Rule</h1>
+<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/Branch-Rule">Branch Rule</a></h1>
