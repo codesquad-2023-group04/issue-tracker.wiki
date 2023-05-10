@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki">🏠 HOME</h1>
+<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki">🏠HOME</h1>
 
 <h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/BE">BE</h1>
   <ul>
@@ -12,6 +12,7 @@
   </ul>
 <h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/FE">FE</h1>
   <ul>
+    <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/FE-Coding-Convention">FE Coding Convention</li>
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/FE-Component-Structure">FE Component Structure</li>
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/FE-Learning-Content">FE Learning Content</li>
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/FE-Retrospective-Report">FE Retrospective Report</li>
@@ -23,4 +24,4 @@
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/iOS-Folder-Structure">iOS Folder Structure</a></li>
   </ul>
 
-<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/Branch-Rule">Branch Rule</h1>
+<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/Branch-Rule"></a>Branch Rule</h1>
