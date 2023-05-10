@@ -1,4 +1,3 @@
-# Coding Convention
 
 ## 1. 약어 사용을 지양한다.
 
