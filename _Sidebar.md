@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki">HOME</h1>
+<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki">🏠HOME</h1>
 
 <h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/BE">BE</h1>
   <ul>
@@ -10,13 +10,13 @@
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/BE-Study-Notes">BE Study Notes</li>
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/BE-TroubleShooting">BE TroubleShooting</li>
   </ul>
-<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/FE"></a>FE</h1>
+<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/FE">FE</h1>
   <ul>
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/FE-Component-Structure">FE Component Structure</li>
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/FE-Learning-Content">FE Learning Content</li>
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/FE-Retrospective-Report">FE Retrospective Report</li>
   </ul>
-<h1>iOS</h1>
+<h1><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/iOS">iOS</h1>
   <ul>
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/iOS-Coding-Convention">iOS Coding Convention</a></li>
     <li><a href="https://github.com/codesquad-2023-group04/issue-tracker/wiki/iOS-Commit-Message-Guide">iOS Commit Message Guide</a></li>
